@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update sitemap to your primary domain
+Sitemap: https://mohand-hamadouche.info/sitemap-index.xml

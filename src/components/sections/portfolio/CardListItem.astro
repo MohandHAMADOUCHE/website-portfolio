@@ -1,0 +1,23 @@
+---
+const { title, sub_title, years, details, thesisUrl, showDetails = true } = Astro.props as any;
+const locale = Astro.url.pathname.startsWith('/fr') ? 'fr' : 'en';
+const thesisLabel = locale === 'fr' ? 'PDF de thèse' : 'Thesis PDF';
+---
+
+<li class="p-5 bg-background-offset shadow-lg rounded-xl border border-default">
+  <div class="flex flex-col sm:flex-row justify-between items-start">
+    <div class="mb-4 sm:mb-0">
+      <h3 class="text-2xl font-semibold">{title}</h3>
+      <p class="text-lg font-medium text-secondary pt-2">{sub_title}</p>
+    </div>
+    <p class="text-sm text-offset sm:text-right whitespace-nowrap">{years}</p>
+  </div>
+  {showDetails && details && (
+    <p class="mt-4 text-offset leading-relaxed">{details}</p>
+  )}
+  {thesisUrl && (
+    <p class="mt-3">
+      <a class="text-primary hover:underline" href={thesisUrl} target="_blank" rel="noopener noreferrer">{thesisLabel}</a>
+    </p>
+  )}
+</li>

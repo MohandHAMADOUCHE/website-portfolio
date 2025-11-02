@@ -1,0 +1,54 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+.astro/
+.cache/
+.vite/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Env files
+.env
+.env.*.local
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Static hosting / deploy caches
+.netlify/
+.vercel/
+.cache/
+
+# Tailwind / PostCSS caches (if any)
+.postcss-cache/
+
+# Optional lockfile rules (usually keep lockfiles)
+# Uncomment to ignore if you intentionally don't want to track them
+# yarn.lock
+# pnpm-lock.yaml
+
+# JetBrains IDE config
+/.idea/
+
+# macOS Finder attributes
+.AppleDouble
+.LSOverride
